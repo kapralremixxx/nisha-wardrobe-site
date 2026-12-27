@@ -1,0 +1,4 @@
+:HL["/nisha-wardrobe-site/_next/static/chunks/2d1ow8qrp14gq.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"zQLG2Dch9XKj9k-IDZCK4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
